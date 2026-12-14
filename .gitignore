@@ -1,0 +1,25 @@
+# virtuelna okruzenja
+mvenv/
+myvenv/
+sklearn-env/
+venv/
+.venv/
+
+# baza (oko 640 MB) - preuzima se posebno, vidi README
+data/
+
+# stari, nesredjeni fajlovi (lokalna arhiva)
+_staro/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# veliki medjurezultati
+*.npy
+*.npz
+*.h5
+
+# Word privremeni fajlovi
+~$*
